@@ -2,46 +2,58 @@
   "schema_version": 1,
   "notice": "הנתונים מתארים דיווחים שנאספו, לא את היקף העבירות בעיר. דיווח אינו הוכחה לקנס, לטיפול או לקביעה משפטית. נתוני המאגר הם צילום מצב ואינם מוכיחים תוקף היסטורי. אין תמונות או פרטי מדווח.",
   "totals": {
-    "filed": 195,
-    "sidewalk": 150,
-    "vehicles": 120,
-    "repeat_vehicles": 32
+    "filed": 361,
+    "sidewalk": 195,
+    "vehicles": 198,
+    "repeat_vehicles": 54
   },
   "sections": [
     [
       "רחובות: דיווחי חניה על מדרכה בלבד",
       [
         [
-          "הפורצים",
-          53
+          "חרלפ",
+          67
         ],
         [
-          "חרלפ",
-          50
+          "הפורצים",
+          62
+        ],
+        [
+          "גנרל פייר קניג",
+          10
         ],
         [
           "פועלי צדק",
           9
         ],
         [
-          "גנרל פייר קניג",
-          8
+          "הפלמ\"ח",
+          6
+        ],
+        [
+          "איתמר בן אבי",
+          5
         ],
         [
           "בן סרוק",
           5
         ],
         [
-          "איתמר בן אבי",
-          3
+          "הסדנא",
+          4
         ],
         [
           "הל\"ה",
           3
         ],
         [
-          "הפלמח",
-          3
+          "בוסתנאי",
+          2
+        ],
+        [
+          "ביל\"ו",
+          2
         ],
         [
           "בן יהודה",
@@ -52,11 +64,11 @@
           2
         ],
         [
-          "הסדנא",
+          "רבי חייא (הגדול)",
           2
         ],
         [
-          "רבי חייא (הגדול)",
+          "רד\"ק",
           2
         ],
         [
@@ -64,7 +76,15 @@
           1
         ],
         [
-          "ביל\"ו",
+          "אלעזר המודעי",
+          1
+        ],
+        [
+          "דוד שמעוני",
+          1
+        ],
+        [
+          "הנרייטה סולד",
           1
         ],
         [
@@ -76,7 +96,15 @@
           1
         ],
         [
+          "חיל ההנדסה",
+          1
+        ],
+        [
           "יהושע ה. ייבין",
+          1
+        ],
+        [
+          "יוסי בן יועזר",
           1
         ],
         [
@@ -98,46 +126,66 @@
       [
         [
           "חרלפ",
-          62
+          115
         ],
         [
           "הפורצים",
-          59
+          82
         ],
         [
           "הפלמח",
-          16
+          33
+        ],
+        [
+          "איתמר בן אבי",
+          20
         ],
         [
           "גנרל פייר קניג",
-          9
+          12
+        ],
+        [
+          "כובשי קטמון",
+          11
+        ],
+        [
+          "הל\"ה",
+          10
+        ],
+        [
+          "הסדנא",
+          10
         ],
         [
           "פועלי צדק",
           9
         ],
         [
-          "הל\"ה",
-          8
-        ],
-        [
           "בן סרוק",
           5
         ],
         [
-          "איתמר בן אבי",
-          3
-        ],
-        [
-          "כובשי קטמון",
-          3
-        ],
-        [
           "שדרות ש\"י עגנון",
-          3
+          5
+        ],
+        [
+          "בילו",
+          4
         ],
         [
           "בן יהודה",
+          4
+        ],
+        [
+          "בוסתנאי",
+          3
+        ],
+        [
+          "אלי כהן",
+          2
+        ],
+        [
+          "אלעזר המודעי",
           2
         ],
         [
@@ -145,7 +193,15 @@
           2
         ],
         [
-          "הסדנא",
+          "המצור",
+          2
+        ],
+        [
+          "טוביה בן חפץ",
+          2
+        ],
+        [
+          "מבצע קדש",
           2
         ],
         [
@@ -153,15 +209,27 @@
           2
         ],
         [
+          "רבן יוחנן בן זכאי",
+          2
+        ],
+        [
+          "רד\"ק",
+          2
+        ],
+        [
+          "שי עגנון",
+          2
+        ],
+        [
           "אגריפס",
           1
         ],
         [
-          "אלעזר המודעי",
+          "דוד שמעוני",
           1
         ],
         [
-          "ביל\"ו",
+          "האר\"י",
           1
         ],
         [
@@ -169,7 +237,23 @@
           1
         ],
         [
+          "הנביאים",
+          1
+        ],
+        [
+          "הנרייטה סולד",
+          1
+        ],
+        [
+          "הנשיא",
+          1
+        ],
+        [
           "הרב נורוק",
+          1
+        ],
+        [
+          "זאב ז'בוטינסקי",
           1
         ],
         [
@@ -177,19 +261,35 @@
           1
         ],
         [
+          "חיל ההנדסה",
+          1
+        ],
+        [
           "יהושע ה. ייבין",
           1
         ],
         [
-          "מבצע קדש",
+          "יוסי בן יועזר",
           1
         ],
         [
-          "רבן יוחנן בן זכאי",
+          "מעגלי יבנה",
+          1
+        ],
+        [
+          "ערמון הנציב",
+          1
+        ],
+        [
+          "קריית מדע",
           1
         ],
         [
           "שלמה המלך",
+          1
+        ],
+        [
+          "שמואל (הנס) בייט",
           1
         ]
       ]
@@ -199,15 +299,35 @@
       [
         [
           "23895403",
-          8
+          17
         ],
         [
           "44057403",
-          8
+          12
         ],
         [
           "3707811",
+          11
+        ],
+        [
+          "4504208",
           7
+        ],
+        [
+          "77924501",
+          7
+        ],
+        [
+          "2227734",
+          6
+        ],
+        [
+          "6159978",
+          6
+        ],
+        [
+          "87583802",
+          6
         ],
         [
           "16855201",
@@ -218,23 +338,27 @@
           5
         ],
         [
-          "2227734",
-          4
-        ],
-        [
-          "4504208",
-          4
-        ],
-        [
           "55163803",
+          5
+        ],
+        [
+          "80866702",
+          5
+        ],
+        [
+          "28861704",
+          4
+        ],
+        [
+          "59924904",
+          4
+        ],
+        [
+          "61786601",
           4
         ],
         [
           "83040702",
-          4
-        ],
-        [
-          "87583802",
           4
         ],
         [
@@ -246,7 +370,27 @@
           3
         ],
         [
+          "14562503",
+          3
+        ],
+        [
+          "22308203",
+          3
+        ],
+        [
           "3227458",
+          3
+        ],
+        [
+          "36687504",
+          3
+        ],
+        [
+          "45602901",
+          3
+        ],
+        [
+          "4899930",
           3
         ],
         [
@@ -254,7 +398,23 @@
           3
         ],
         [
-          "77924501",
+          "65310202",
+          3
+        ],
+        [
+          "74511303",
+          3
+        ],
+        [
+          "8568816",
+          3
+        ],
+        [
+          "85771503",
+          3
+        ],
+        [
+          "9927864",
           3
         ],
         [
@@ -266,7 +426,11 @@
           2
         ],
         [
-          "28861704",
+          "1912929",
+          2
+        ],
+        [
+          "27283502",
           2
         ],
         [
@@ -274,19 +438,19 @@
           2
         ],
         [
-          "45602901",
-          2
-        ],
-        [
           "46262503",
           2
         ],
         [
-          "59924904",
+          "49372801",
           2
         ],
         [
-          "6159978",
+          "5404034",
+          2
+        ],
+        [
+          "5724631",
           2
         ],
         [
@@ -295,6 +459,14 @@
         ],
         [
           "6841458",
+          2
+        ],
+        [
+          "69728003",
+          2
+        ],
+        [
+          "72108801",
           2
         ],
         [
@@ -310,7 +482,19 @@
           2
         ],
         [
-          "80866702",
+          "8230871",
+          2
+        ],
+        [
+          "8502866",
+          2
+        ],
+        [
+          "85264703",
+          2
+        ],
+        [
+          "85818003",
           2
         ],
         [
@@ -318,15 +502,27 @@
           2
         ],
         [
+          "9608619",
+          2
+        ],
+        [
           "9632254",
           2
         ],
         [
-          "9927864",
+          "9689354",
           2
         ],
         [
+          "11969704",
+          1
+        ],
+        [
           "12178301",
+          1
+        ],
+        [
+          "1303971",
           1
         ],
         [
@@ -334,11 +530,27 @@
           1
         ],
         [
+          "14443203",
+          1
+        ],
+        [
+          "15495101",
+          1
+        ],
+        [
+          "19064602",
+          1
+        ],
+        [
           "20456304",
           1
         ],
         [
-          "22308203",
+          "21242502",
+          1
+        ],
+        [
+          "22560003",
           1
         ],
         [
@@ -354,11 +566,19 @@
           1
         ],
         [
+          "23741903",
+          1
+        ],
+        [
           "2410530",
           1
         ],
         [
           "25299003",
+          1
+        ],
+        [
+          "2555930",
           1
         ],
         [
@@ -370,11 +590,23 @@
           1
         ],
         [
-          "27283502",
+          "27366703",
+          1
+        ],
+        [
+          "27706404",
           1
         ],
         [
           "28275501",
+          1
+        ],
+        [
+          "2933960",
+          1
+        ],
+        [
+          "30037102",
           1
         ],
         [
@@ -406,7 +638,15 @@
           1
         ],
         [
+          "33806404",
+          1
+        ],
+        [
           "3425855",
+          1
+        ],
+        [
+          "35003304",
           1
         ],
         [
@@ -422,11 +662,47 @@
           1
         ],
         [
-          "36687504",
+          "3689237",
           1
         ],
         [
-          "3689237",
+          "37684604",
+          1
+        ],
+        [
+          "38621003",
+          1
+        ],
+        [
+          "3907118",
+          1
+        ],
+        [
+          "39949602",
+          1
+        ],
+        [
+          "40595102",
+          1
+        ],
+        [
+          "41554503",
+          1
+        ],
+        [
+          "4176030",
+          1
+        ],
+        [
+          "4214126",
+          1
+        ],
+        [
+          "4218411",
+          1
+        ],
+        [
+          "4221008",
           1
         ],
         [
@@ -438,7 +714,19 @@
           1
         ],
         [
+          "43451704",
+          1
+        ],
+        [
           "4409333",
+          1
+        ],
+        [
+          "4459126",
+          1
+        ],
+        [
+          "4504708",
           1
         ],
         [
@@ -454,15 +742,19 @@
           1
         ],
         [
-          "49372801",
-          1
-        ],
-        [
           "49806703",
           1
         ],
         [
+          "50137204",
+          1
+        ],
+        [
           "5036830",
+          1
+        ],
+        [
+          "51312902",
           1
         ],
         [
@@ -475,6 +767,14 @@
         ],
         [
           "5188730",
+          1
+        ],
+        [
+          "5200933",
+          1
+        ],
+        [
+          "52578803",
           1
         ],
         [
@@ -494,11 +794,31 @@
           1
         ],
         [
+          "5530434",
+          1
+        ],
+        [
+          "5697026",
+          1
+        ],
+        [
+          "5747473",
+          1
+        ],
+        [
           "5839312",
           1
         ],
         [
+          "5854131",
+          1
+        ],
+        [
           "59366002",
+          1
+        ],
+        [
+          "60241804",
           1
         ],
         [
@@ -510,7 +830,19 @@
           1
         ],
         [
+          "60963303",
+          1
+        ],
+        [
           "6111731",
+          1
+        ],
+        [
+          "6136039",
+          1
+        ],
+        [
+          "6141033",
           1
         ],
         [
@@ -530,11 +862,23 @@
           1
         ],
         [
+          "64220002",
+          1
+        ],
+        [
+          "6447773",
+          1
+        ],
+        [
           "64541902",
           1
         ],
         [
           "6475732",
+          1
+        ],
+        [
+          "65285503",
           1
         ],
         [
@@ -546,11 +890,27 @@
           1
         ],
         [
+          "66104504",
+          1
+        ],
+        [
+          "67401203",
+          1
+        ],
+        [
+          "6747252",
+          1
+        ],
+        [
+          "68686502",
+          1
+        ],
+        [
           "6872154",
           1
         ],
         [
-          "69728003",
+          "69733103",
           1
         ],
         [
@@ -566,7 +926,7 @@
           1
         ],
         [
-          "72108801",
+          "7256737",
           1
         ],
         [
@@ -582,11 +942,15 @@
           1
         ],
         [
+          "7425337",
+          1
+        ],
+        [
           "74484404",
           1
         ],
         [
-          "74511303",
+          "75046701",
           1
         ],
         [
@@ -598,6 +962,10 @@
           1
         ],
         [
+          "76318302",
+          1
+        ],
+        [
           "76568201",
           1
         ],
@@ -606,11 +974,23 @@
           1
         ],
         [
+          "78710601",
+          1
+        ],
+        [
           "7873150",
           1
         ],
         [
+          "80009804",
+          1
+        ],
+        [
           "80095201",
+          1
+        ],
+        [
+          "80340103",
           1
         ],
         [
@@ -619,6 +999,10 @@
         ],
         [
           "8048079",
+          1
+        ],
+        [
+          "82166602",
           1
         ],
         [
@@ -634,11 +1018,19 @@
           1
         ],
         [
-          "8502866",
+          "8306168",
           1
         ],
         [
-          "85264703",
+          "83743801",
+          1
+        ],
+        [
+          "84541902",
+          1
+        ],
+        [
+          "8491375",
           1
         ],
         [
@@ -654,6 +1046,18 @@
           1
         ],
         [
+          "87161104",
+          1
+        ],
+        [
+          "8764054",
+          1
+        ],
+        [
+          "88020503",
+          1
+        ],
+        [
           "88687001",
           1
         ],
@@ -666,11 +1070,19 @@
           1
         ],
         [
+          "9093264",
+          1
+        ],
+        [
+          "9351264",
+          1
+        ],
+        [
           "9511932",
           1
         ],
         [
-          "9689354",
+          "9688954",
           1
         ],
         [
@@ -755,6 +1167,14 @@
           9
         ],
         [
+          "2026-10-28",
+          1
+        ],
+        [
+          "2026-10-29",
+          1
+        ],
+        [
           "2026-10-30",
           2
         ],
@@ -765,12 +1185,80 @@
         [
           "2026-11-02",
           20
+        ],
+        [
+          "2026-11-03",
+          24
+        ],
+        [
+          "2026-11-04",
+          13
+        ],
+        [
+          "2026-11-05",
+          20
+        ],
+        [
+          "2026-11-06",
+          20
+        ],
+        [
+          "2026-11-08",
+          28
+        ],
+        [
+          "2026-11-09",
+          8
+        ],
+        [
+          "2026-11-10",
+          12
+        ],
+        [
+          "2026-11-11",
+          6
+        ],
+        [
+          "2026-11-12",
+          12
+        ],
+        [
+          "2026-11-13",
+          5
+        ],
+        [
+          "2026-11-15",
+          2
+        ],
+        [
+          "2026-11-17",
+          6
+        ],
+        [
+          "2026-11-19",
+          1
+        ],
+        [
+          "2026-11-21",
+          2
+        ],
+        [
+          "2026-11-24",
+          3
+        ],
+        [
+          "2026-12-06",
+          2
         ]
       ]
     ],
     [
       "ימי צילום",
       [
+        [
+          "2026-07-03",
+          1
+        ],
         [
           "2026-10-08",
           6
@@ -824,6 +1312,14 @@
           9
         ],
         [
+          "2026-10-28",
+          1
+        ],
+        [
+          "2026-10-29",
+          1
+        ],
+        [
           "2026-10-30",
           2
         ],
@@ -834,6 +1330,62 @@
         [
           "2026-11-02",
           20
+        ],
+        [
+          "2026-11-03",
+          25
+        ],
+        [
+          "2026-11-04",
+          11
+        ],
+        [
+          "2026-11-05",
+          20
+        ],
+        [
+          "2026-11-06",
+          19
+        ],
+        [
+          "2026-11-08",
+          23
+        ],
+        [
+          "2026-11-09",
+          8
+        ],
+        [
+          "2026-11-10",
+          11
+        ],
+        [
+          "2026-11-11",
+          6
+        ],
+        [
+          "2026-11-12",
+          10
+        ],
+        [
+          "2026-11-13",
+          5
+        ],
+        [
+          "2026-11-15",
+          2
+        ],
+        [
+          "2026-11-17",
+          6
+        ],
+        [
+          "2026-11-19",
+          1
+        ],
+        [
+          "2026-11-21",
+          2
         ]
       ]
     ],
@@ -842,55 +1394,75 @@
       [
         [
           "05:00",
-          45
+          101
         ],
         [
           "06:00",
-          16
+          33
         ],
         [
           "07:00",
-          9
+          11
         ],
         [
           "08:00",
-          2
+          9
         ],
         [
           "09:00",
-          8
+          17
         ],
         [
           "10:00",
           9
         ],
         [
+          "11:00",
+          2
+        ],
+        [
           "12:00",
-          1
+          2
+        ],
+        [
+          "13:00",
+          2
         ],
         [
           "14:00",
-          1
+          3
+        ],
+        [
+          "15:00",
+          9
         ],
         [
           "16:00",
-          12
+          20
         ],
         [
           "17:00",
-          7
+          29
         ],
         [
           "18:00",
-          7
+          12
         ],
         [
           "19:00",
-          18
+          19
         ],
         [
           "20:00",
+          5
+        ],
+        [
+          "21:00",
           1
+        ],
+        [
+          "22:00",
+          4
         ]
       ]
     ],
@@ -898,38 +1470,42 @@
       "יום בשבוע לפי זמן צילום",
       [
         [
-          "ראשון",
-          32
-        ],
-        [
-          "שני",
-          31
-        ],
-        [
           "שלישי",
-          19
+          61
         ],
         [
-          "רביעי",
-          18
-        ],
-        [
-          "שישי",
-          17
+          "ראשון",
+          57
         ],
         [
           "חמישי",
-          12
+          44
+        ],
+        [
+          "שישי",
+          42
+        ],
+        [
+          "שני",
+          39
+        ],
+        [
+          "רביעי",
+          36
         ],
         [
           "שבת",
-          7
+          9
         ]
       ]
     ],
     [
       "מגמה שבועית לפי זמן צילום",
       [
+        [
+          "2026-W27",
+          1
+        ],
         [
           "2026-W41",
           36
@@ -944,11 +1520,19 @@
         ],
         [
           "2026-W44",
-          24
+          26
         ],
         [
           "2026-W45",
-          20
+          118
+        ],
+        [
+          "2026-W46",
+          42
+        ],
+        [
+          "2026-W47",
+          9
         ]
       ]
     ],
@@ -957,26 +1541,62 @@
       [
         [
           "חניה על מדרכה",
-          150
+          195
         ],
         [
           "red_white_curb",
-          16
+          54
+        ],
+        [
+          "sidewalk",
+          30
         ],
         [
           "חניה במעבר חציה",
-          9
+          20
+        ],
+        [
+          "abandoned",
+          6
+        ],
+        [
+          "private_parking_block",
+          6
         ],
         [
           "bus_stop_parking",
           4
         ],
         [
+          "red_white_crosswalk",
+          4
+        ],
+        [
+          "corner",
+          3
+        ],
+        [
+          "abandoned_vehicle",
+          2
+        ],
+        [
+          "construction_fencing_broken",
+          2
+        ],
+        [
           "crosswalk_obstruction",
           2
         ],
         [
-          "private_parking_block",
+          "forbidden_parking",
+          2
+        ],
+        [
+          "junction_parking",
+          2
+        ],
+        [
+          "red_white",
           2
         ],
         [
@@ -992,6 +1612,22 @@
           2
         ],
         [
+          "abandoned_bicycle",
+          1
+        ],
+        [
+          "bicycle_rack_request",
+          1
+        ],
+        [
+          "bike_path_flooding",
+          1
+        ],
+        [
+          "blocked_parking",
+          1
+        ],
+        [
           "broken_sidewalk_asphalt",
           1
         ],
@@ -1000,15 +1636,59 @@
           1
         ],
         [
+          "crosswalk",
+          1
+        ],
+        [
           "cycle_path_block",
           1
         ],
         [
-          "junction_parking",
+          "faded_crosswalk",
           1
         ],
         [
-          "red_white_crosswalk",
+          "fallen_separation_fence",
+          1
+        ],
+        [
+          "fallen_traffic_sign",
+          1
+        ],
+        [
+          "fence_relocation_request",
+          1
+        ],
+        [
+          "green_waste",
+          1
+        ],
+        [
+          "no_stopping",
+          1
+        ],
+        [
+          "other",
+          1
+        ],
+        [
+          "sign_request",
+          1
+        ],
+        [
+          "signage_request",
+          1
+        ],
+        [
+          "traffic_obstruction",
+          1
+        ],
+        [
+          "user_filed_enforcement_request",
+          1
+        ],
+        [
+          "waste_removal",
           1
         ],
         [
@@ -1025,10 +1705,10 @@
       0,
       0,
       0,
-      15,
+      22,
       7,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -1051,48 +1731,22 @@
       0,
       0,
       0,
+      26,
       7,
-      5,
       3,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2,
-      0,
-      2,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
-      9,
       1,
       0,
       0,
       0,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      2,
-      0,
-      0,
+      1,
       6,
+      4,
+      5,
+      7,
       0,
+      1,
       0,
       0,
       0
@@ -1103,13 +1757,8 @@
       0,
       0,
       0,
+      14,
       3,
-      3,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -1117,82 +1766,113 @@
       0,
       0,
       1,
-      5,
-      0,
-      0,
-      0,
-      0
-    ],
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
-      7,
-      0,
-      0,
-      2,
-      8,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      7,
-      0,
-      0,
-      0,
-      0
-    ],
-    [
-      0,
-      0,
-      0,
       0,
       0,
       4,
+      8,
       0,
       6,
       0,
       0,
-      9,
+      0,
+      0
+    ],
+    [
       0,
       0,
       0,
       0,
       0,
       5,
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      3,
+      9,
+      1,
+      6,
+      2,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      0,
+      0,
+      7,
+      15,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      6,
+      8,
+      0,
+      2,
+      9,
+      0,
+      1,
+      0,
+      0,
+      0,
+      6,
       5,
       2,
       0,
@@ -1205,7 +1885,7 @@
   "vehicle_registry": [
     {
       "plate": "23895403",
-      "reports": 8,
+      "reports": 17,
       "registry_colour": "אפור בהיר",
       "licence_valid_until": "2027-01-07",
       "test_date": null,
@@ -1215,7 +1895,7 @@
     },
     {
       "plate": "44057403",
-      "reports": 8,
+      "reports": 12,
       "registry_colour": "כסף",
       "licence_valid_until": "2027-05-03",
       "test_date": null,
@@ -1225,13 +1905,63 @@
     },
     {
       "plate": "3707811",
-      "reports": 7,
+      "reports": 11,
       "registry_colour": "שחור",
       "licence_valid_until": "2027-07-17",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "4504208",
+      "reports": 7,
+      "registry_colour": null,
+      "licence_valid_until": "2027-09-25",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "77924501",
+      "reports": 7,
+      "registry_colour": null,
+      "licence_valid_until": "2027-06-17",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "2227734",
+      "reports": 6,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-05-20",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "6159978",
+      "reports": 6,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-05-09",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "87583802",
+      "reports": 6,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-05-03",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה קורולה שנהב לבן"
     },
     {
       "plate": "16855201",
@@ -1254,32 +1984,52 @@
       "recorded_vehicle_description": ""
     },
     {
-      "plate": "2227734",
-      "reports": 4,
-      "registry_colour": "כסף",
-      "licence_valid_until": "2027-05-20",
-      "test_date": null,
-      "has_disability_tag": null,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": ""
-    },
-    {
-      "plate": "4504208",
-      "reports": 4,
-      "registry_colour": "כחול מטל",
-      "licence_valid_until": "2027-09-25",
-      "test_date": null,
-      "has_disability_tag": null,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": ""
-    },
-    {
       "plate": "55163803",
-      "reports": 4,
+      "reports": 5,
       "registry_colour": "שנהב לבן",
       "licence_valid_until": "2027-09-26",
       "test_date": null,
       "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "80866702",
+      "reports": 5,
+      "registry_colour": "אפור מטל",
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "28861704",
+      "reports": 4,
+      "registry_colour": "אפור",
+      "licence_valid_until": "2027-04-13",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "59924904",
+      "reports": 4,
+      "registry_colour": "שחור מטלי",
+      "licence_valid_until": "2027-04-26",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "61786601",
+      "reports": 4,
+      "registry_colour": "אדום",
+      "licence_valid_until": "2027-02-19",
+      "test_date": null,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
     },
@@ -1292,16 +2042,6 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
-    },
-    {
-      "plate": "87583802",
-      "reports": 4,
-      "registry_colour": "שנהב לבן",
-      "licence_valid_until": "2027-05-03",
-      "test_date": null,
-      "has_disability_tag": true,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "טויוטה קורולה שנהב לבן"
     },
     {
       "plate": "9150939",
@@ -1324,12 +2064,62 @@
       "recorded_vehicle_description": "KONA grey"
     },
     {
+      "plate": "14562503",
+      "reports": 3,
+      "registry_colour": "אדום",
+      "licence_valid_until": "2027-06-08",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה יאריס קרוס אדומה"
+    },
+    {
+      "plate": "22308203",
+      "reports": 3,
+      "registry_colour": "בז",
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
       "plate": "3227458",
       "reports": 3,
       "registry_colour": "כסף מטלי",
       "licence_valid_until": "2026-11-27",
       "test_date": null,
       "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "36687504",
+      "reports": 3,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-10-25",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "45602901",
+      "reports": 3,
+      "registry_colour": null,
+      "licence_valid_until": "2027-10-13",
+      "test_date": null,
+      "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "4899930",
+      "reports": 3,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-04-12",
+      "test_date": null,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
     },
@@ -1344,10 +2134,50 @@
       "recorded_vehicle_description": ""
     },
     {
-      "plate": "77924501",
+      "plate": "65310202",
+      "reports": 3,
+      "registry_colour": "אפור",
+      "licence_valid_until": "2027-08-31",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "קיה נירו אפורה"
+    },
+    {
+      "plate": "74511303",
       "reports": 3,
       "registry_colour": "שנהב לבן",
-      "licence_valid_until": "2027-06-17",
+      "licence_valid_until": "2027-05-19",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "8568816",
+      "reports": 3,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-02-04",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "85771503",
+      "reports": 3,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-08-14",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "9927864",
+      "reports": 3,
+      "registry_colour": "אפור מטל",
+      "licence_valid_until": null,
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
@@ -1374,12 +2204,22 @@
       "recorded_vehicle_description": ""
     },
     {
-      "plate": "28861704",
+      "plate": "1912929",
       "reports": 2,
-      "registry_colour": "אפור",
-      "licence_valid_until": "2027-04-13",
+      "registry_colour": "כסף",
+      "licence_valid_until": "2024-05-27",
       "test_date": null,
-      "has_disability_tag": false,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "ניסאן ALMERA SLX, כסף"
+    },
+    {
+      "plate": "27283502",
+      "reports": 2,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-07-21",
+      "test_date": null,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
     },
@@ -1388,16 +2228,6 @@
       "reports": 2,
       "registry_colour": "כסף",
       "licence_valid_until": "2026-10-24",
-      "test_date": null,
-      "has_disability_tag": false,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": ""
-    },
-    {
-      "plate": "45602901",
-      "reports": 2,
-      "registry_colour": null,
-      "licence_valid_until": "2027-10-13",
       "test_date": null,
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
@@ -1414,24 +2244,34 @@
       "recorded_vehicle_description": "COROLLA white"
     },
     {
-      "plate": "59924904",
+      "plate": "49372801",
       "reports": 2,
-      "registry_colour": "שחור מטלי",
-      "licence_valid_until": "2027-04-26",
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-07-08",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": ""
+      "recorded_vehicle_description": "פולקסווגן פולו שנהב לבן"
     },
     {
-      "plate": "6159978",
+      "plate": "5404034",
       "reports": 2,
-      "registry_colour": "כסף",
-      "licence_valid_until": "2027-05-09",
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-08-24",
       "test_date": null,
-      "has_disability_tag": false,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": ""
+      "recorded_vehicle_description": "סובארו אימפרזה שנהב לבן"
+    },
+    {
+      "plate": "5724631",
+      "reports": 2,
+      "registry_colour": "אפור מטל",
+      "licence_valid_until": "2027-09-28",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "הונדה אינסייט אפורה מטלית"
     },
     {
       "plate": "6790937",
@@ -1452,6 +2292,26 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "69728003",
+      "reports": 2,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-02-20",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "72108801",
+      "reports": 2,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-01-27",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "שברולט ספארק לבנה"
     },
     {
       "plate": "73274504",
@@ -1484,14 +2344,44 @@
       "recorded_vehicle_description": ""
     },
     {
-      "plate": "80866702",
+      "plate": "8230871",
       "reports": 2,
-      "registry_colour": "אפור מטל",
-      "licence_valid_until": null,
+      "registry_colour": null,
+      "licence_valid_until": "2027-07-13",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה קורולה כסף מטלי"
+    },
+    {
+      "plate": "8502866",
+      "reports": 2,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-02-14",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "85264703",
+      "reports": 2,
+      "registry_colour": "אפור כהה",
+      "licence_valid_until": "2026-12-31",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "85818003",
+      "reports": 2,
+      "registry_colour": "אפור",
+      "licence_valid_until": "2027-08-18",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סיאט איביזה אפורה"
     },
     {
       "plate": "91695201",
@@ -1504,6 +2394,16 @@
       "recorded_vehicle_description": "מרצדס E220 אפור ברונזה"
     },
     {
+      "plate": "9608619",
+      "reports": 2,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2026-10-07",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "אופל קורסה שנהב-לבן"
+    },
+    {
       "plate": "9632254",
       "reports": 2,
       "registry_colour": "אפור",
@@ -1514,14 +2414,24 @@
       "recorded_vehicle_description": ""
     },
     {
-      "plate": "9927864",
+      "plate": "9689354",
       "reports": 2,
-      "registry_colour": "אפור מטל",
-      "licence_valid_until": "2027-05-03",
+      "registry_colour": "כחול",
+      "licence_valid_until": "2027-04-04",
+      "test_date": null,
+      "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "11969704",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2026-12-31",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": ""
+      "recorded_vehicle_description": "מיצובישי אאוטלנדר כסף מטלי"
     },
     {
       "plate": "12178301",
@@ -1534,6 +2444,16 @@
       "recorded_vehicle_description": "טויוטה C-HR אפורה"
     },
     {
+      "plate": "1303971",
+      "reports": 1,
+      "registry_colour": "צהוב",
+      "licence_valid_until": "2026-10-26",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פולקסווגן פולו צהובה"
+    },
+    {
       "plate": "13915001",
       "reports": 1,
       "registry_colour": "כסוף כהה",
@@ -1542,6 +2462,36 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "קיה פיקנטו כסופה כהה"
+    },
+    {
+      "plate": "14443203",
+      "reports": 1,
+      "registry_colour": "תכלת מטאלי",
+      "licence_valid_until": "2027-06-01",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה קורולה תכלת מטאלי"
+    },
+    {
+      "plate": "15495101",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-10-16",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "יונדאי I25, שנהב לבן"
+    },
+    {
+      "plate": "19064602",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-07-05",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "קיה נירו כסופה"
     },
     {
       "plate": "20456304",
@@ -1554,14 +2504,24 @@
       "recorded_vehicle_description": "הונדה ג'אז קרוסטאר שחורה"
     },
     {
-      "plate": "22308203",
+      "plate": "21242502",
       "reports": 1,
-      "registry_colour": "בז",
-      "licence_valid_until": "2026-11-29",
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-07-20",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סוזוקי CROSSOVER, שנהב לבן"
+    },
+    {
+      "plate": "22560003",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-10-22",
       "test_date": null,
       "has_disability_tag": true,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "טויוטה AYGO X בז'"
+      "recorded_vehicle_description": "INFINITI QX60 שנהב לבן"
     },
     {
       "plate": "23588803",
@@ -1594,6 +2554,16 @@
       "recorded_vehicle_description": "מיצובישי אאוטלנדר כסף מטאלי"
     },
     {
+      "plate": "23741903",
+      "reports": 1,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2027-01-04",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "אאודי A5 ספורטבק שחורה"
+    },
+    {
       "plate": "2410530",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -1612,6 +2582,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "מיצובישי ספייס סטאר לבן"
+    },
+    {
+      "plate": "2555930",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-10-29",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פורד FOCUS, כסף מטלי"
     },
     {
       "plate": "26063901",
@@ -1634,14 +2614,24 @@
       "recorded_vehicle_description": "ב.מ.וו X4 שחורה"
     },
     {
-      "plate": "27283502",
+      "plate": "27366703",
       "reports": 1,
       "registry_colour": "שנהב לבן",
-      "licence_valid_until": "2027-07-21",
+      "licence_valid_until": "2026-12-18",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "VENUE"
+      "recorded_vehicle_description": "קיה ריו שנהב לבן"
+    },
+    {
+      "plate": "27706404",
+      "reports": 1,
+      "registry_colour": "שחור מטלי",
+      "licence_valid_until": "2027-04-09",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "יונדאי סונטה שחורה מטלית"
     },
     {
       "plate": "28275501",
@@ -1652,6 +2642,26 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "208"
+    },
+    {
+      "plate": "2933960",
+      "reports": 1,
+      "registry_colour": "אפור",
+      "licence_valid_until": "2027-01-23",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סובארו IMPREZA, אפור"
+    },
+    {
+      "plate": "30037102",
+      "reports": 1,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2027-03-08",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "שברולט TRAVERSE, שחור"
     },
     {
       "plate": "3026853",
@@ -1724,6 +2734,16 @@
       "recorded_vehicle_description": "יונדאי באיון כחולה"
     },
     {
+      "plate": "33806404",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-02-10",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה קורולה קרוס כסף מטלי"
+    },
+    {
       "plate": "3425855",
       "reports": 1,
       "registry_colour": "שחור מטלי",
@@ -1732,6 +2752,16 @@
       "has_disability_tag": true,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "שברולט ספארק שחורה"
+    },
+    {
+      "plate": "35003304",
+      "reports": 1,
+      "registry_colour": "אפור כהה",
+      "licence_valid_until": "2027-07-26",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סקודה קאמיק אפור כהה"
     },
     {
       "plate": "35573604",
@@ -1764,16 +2794,6 @@
       "recorded_vehicle_description": "פורד שחורה"
     },
     {
-      "plate": "36687504",
-      "reports": 1,
-      "registry_colour": null,
-      "licence_valid_until": null,
-      "test_date": null,
-      "has_disability_tag": null,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "יונדאי ונייו לבנה"
-    },
-    {
       "plate": "3689237",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -1782,6 +2802,106 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "Mitsubishi Outlander white"
+    },
+    {
+      "plate": "37684604",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-09-07",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "דונגפנג BOX שנהב לבן"
+    },
+    {
+      "plate": "38621003",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-02-15",
+      "test_date": null,
+      "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה יאריס קרוס כסוף"
+    },
+    {
+      "plate": "3907118",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2026-07-01",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "שברולט לומינה סדאן, שנהב לבן"
+    },
+    {
+      "plate": "39949602",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-06-12",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "מיצובישי ASX כסופה"
+    },
+    {
+      "plate": "40595102",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-01-23",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "קיה פיקנטו שנהב לבן"
+    },
+    {
+      "plate": "41554503",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-02-15",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "ג׳ילי GEOMETRY C, כסף"
+    },
+    {
+      "plate": "4176030",
+      "reports": 1,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2027-02-15",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פיאט 500 שחורה"
+    },
+    {
+      "plate": "4214126",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-05-26",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה COROLLA CROSS שנהב לבן"
+    },
+    {
+      "plate": "4218411",
+      "reports": 1,
+      "registry_colour": "ברונזה",
+      "licence_valid_until": "2027-09-14",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "יונדאי I25, צבע ברונזה"
+    },
+    {
+      "plate": "4221008",
+      "reports": 1,
+      "registry_colour": "כחול מטל",
+      "licence_valid_until": "2027-07-03",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "הונדה HR-V כחול מטלי"
     },
     {
       "plate": "42535201",
@@ -1804,6 +2924,16 @@
       "recorded_vehicle_description": "קיה פיקנטו לבנה"
     },
     {
+      "plate": "43451704",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2026-12-01",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה היילקס (טנדר) שנהב-לבן"
+    },
+    {
       "plate": "4409333",
       "reports": 1,
       "registry_colour": "בז",
@@ -1812,6 +2942,26 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "CEED"
+    },
+    {
+      "plate": "4459126",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-02-11",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה COROLLA TS שנהב לבן"
+    },
+    {
+      "plate": "4504708",
+      "reports": 1,
+      "registry_colour": "שנהב",
+      "licence_valid_until": "2026-11-28",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "הונדה ג'אז שנהב לבן"
     },
     {
       "plate": "46508603",
@@ -1844,16 +2994,6 @@
       "recorded_vehicle_description": "סיאט איביזה לבנה"
     },
     {
-      "plate": "49372801",
-      "reports": 1,
-      "registry_colour": "שנהב לבן",
-      "licence_valid_until": "2027-07-08",
-      "test_date": null,
-      "has_disability_tag": true,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "פולקסווגן פולו שנהב לבן"
-    },
-    {
       "plate": "49806703",
       "reports": 1,
       "registry_colour": "אפור כהה",
@@ -1864,6 +3004,16 @@
       "recorded_vehicle_description": "סובארו פורסטר ספורט אפורה כהה"
     },
     {
+      "plate": "50137204",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-01-01",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "לקסוס RX450PHEV שנהב לבן"
+    },
+    {
       "plate": "5036830",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -1872,6 +3022,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "טויוטה RAV4 שנהב לבן"
+    },
+    {
+      "plate": "51312902",
+      "reports": 1,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2027-06-28",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "שברולט אקווינוקס שחורה"
     },
     {
       "plate": "51474101",
@@ -1902,6 +3062,26 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "טויוטה קורולה לבנה"
+    },
+    {
+      "plate": "5200933",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-06-21",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "קיה CEED, צבע כסף"
+    },
+    {
+      "plate": "52578803",
+      "reports": 1,
+      "registry_colour": "שנהב",
+      "licence_valid_until": "2027-08-30",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פיג׳ו 2008 שנהב לבן"
     },
     {
       "plate": "53056104",
@@ -1944,6 +3124,36 @@
       "recorded_vehicle_description": "פולקסווגן פולו לבן"
     },
     {
+      "plate": "5530434",
+      "reports": 1,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2026-11-17",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סובארו IMPREZA, שחור"
+    },
+    {
+      "plate": "5697026",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-08-12",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "יונדאי אלנטרה היברידית (מונית) שנהב-לבן"
+    },
+    {
+      "plate": "5747473",
+      "reports": 1,
+      "registry_colour": null,
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סיאט כחולה"
+    },
+    {
       "plate": "5839312",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -1954,6 +3164,16 @@
       "recorded_vehicle_description": "יונדאי i35 לבן"
     },
     {
+      "plate": "5854131",
+      "reports": 1,
+      "registry_colour": null,
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "Volvo S60 silver"
+    },
+    {
       "plate": "59366002",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -1962,6 +3182,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "סוזוקי איגניס שנהב לבן"
+    },
+    {
+      "plate": "60241804",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-06-20",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פולקסווגן קאדי לבן שנהב"
     },
     {
       "plate": "6052080",
@@ -1984,6 +3214,16 @@
       "recorded_vehicle_description": "BMW X7"
     },
     {
+      "plate": "60963303",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-05-18",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פולקסווגן CARAVELLE שנהב לבן"
+    },
+    {
       "plate": "6111731",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -1992,6 +3232,26 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "XC60 T5"
+    },
+    {
+      "plate": "6136039",
+      "reports": 1,
+      "registry_colour": "כסוף כהה",
+      "licence_valid_until": "2026-06-04",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "יונדאי אלנטרה כסוף כהה"
+    },
+    {
+      "plate": "6141033",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-09-28",
+      "test_date": null,
+      "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "קיה פיקנטו לבן"
     },
     {
       "plate": "62549702",
@@ -2034,6 +3294,26 @@
       "recorded_vehicle_description": "SWIFT"
     },
     {
+      "plate": "64220002",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-01-10",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סקודה סופרב כסופה מטלית"
+    },
+    {
+      "plate": "6447773",
+      "reports": 1,
+      "registry_colour": "שחור מטלי",
+      "licence_valid_until": "2026-09-12",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פולקסווגן טרנספורטר שחור מטלי"
+    },
+    {
       "plate": "64541902",
       "reports": 1,
       "registry_colour": "אפור",
@@ -2052,6 +3332,16 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "אלפא רומיאו ג׳ולייטה שחורה"
+    },
+    {
+      "plate": "65285503",
+      "reports": 1,
+      "registry_colour": null,
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סיטרואן C3 לבנה"
     },
     {
       "plate": "6533831",
@@ -2074,6 +3364,46 @@
       "recorded_vehicle_description": "מזדה 3 אפורה"
     },
     {
+      "plate": "66104504",
+      "reports": 1,
+      "registry_colour": null,
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "יונדאי וניו אפורה כהה"
+    },
+    {
+      "plate": "67401203",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-02-14",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה TOYOTA C-HR כסף מטלי"
+    },
+    {
+      "plate": "6747252",
+      "reports": 1,
+      "registry_colour": null,
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "Toyota Corolla black"
+    },
+    {
+      "plate": "68686502",
+      "reports": 1,
+      "registry_colour": "אדום",
+      "licence_valid_until": "2027-09-30",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סקודה קאמיק אדומה"
+    },
+    {
       "plate": "6872154",
       "reports": 1,
       "registry_colour": "כסוף כהה",
@@ -2084,14 +3414,14 @@
       "recorded_vehicle_description": "MAZDA 2"
     },
     {
-      "plate": "69728003",
+      "plate": "69733103",
       "reports": 1,
-      "registry_colour": null,
-      "licence_valid_until": "2027-02-20",
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-02-18",
       "test_date": null,
-      "has_disability_tag": false,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "טויוטה יאריס היברידית לבנה"
+      "recorded_vehicle_description": "טויוטה יאריס היברידית שנהב לבן"
     },
     {
       "plate": "6977079",
@@ -2124,14 +3454,14 @@
       "recorded_vehicle_description": "רנו קליאו לבנה"
     },
     {
-      "plate": "72108801",
+      "plate": "7256737",
       "reports": 1,
       "registry_colour": "שנהב לבן",
-      "licence_valid_until": "2027-01-27",
+      "licence_valid_until": "2027-02-28",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "שברולט ספארק לבנה"
+      "recorded_vehicle_description": "דאצ'יה DUSTER, צבע שנהב לבן"
     },
     {
       "plate": "7314838",
@@ -2164,6 +3494,16 @@
       "recorded_vehicle_description": "I10"
     },
     {
+      "plate": "7425337",
+      "reports": 1,
+      "registry_colour": "אפור מטל",
+      "licence_valid_until": "2027-03-19",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "אינפיניטי Q70 אפור מטלי"
+    },
+    {
       "plate": "74484404",
       "reports": 1,
       "registry_colour": null,
@@ -2174,14 +3514,14 @@
       "recorded_vehicle_description": "טנדר שברולט סילברדו אפור-כסוף"
     },
     {
-      "plate": "74511303",
+      "plate": "75046701",
       "reports": 1,
-      "registry_colour": "שנהב לבן",
-      "licence_valid_until": "2027-05-19",
+      "registry_colour": "שנהב",
+      "licence_valid_until": "2027-06-11",
       "test_date": null,
-      "has_disability_tag": false,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "טויוטה אייגו X לבנה"
+      "recorded_vehicle_description": "סוזוקי איגניס שנהב לבן"
     },
     {
       "plate": "7543371",
@@ -2204,6 +3544,16 @@
       "recorded_vehicle_description": "פורד אקספלורר כסוף"
     },
     {
+      "plate": "76318302",
+      "reports": 1,
+      "registry_colour": "כסוף בהיר",
+      "licence_valid_until": "2027-02-09",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "מיצובישי ספייס סטאר כסופה"
+    },
+    {
       "plate": "76568201",
       "reports": 1,
       "registry_colour": "שנהב לבן",
@@ -2224,6 +3574,16 @@
       "recorded_vehicle_description": "טויוטה C-HR כסופה"
     },
     {
+      "plate": "78710601",
+      "reports": 1,
+      "registry_colour": "כחול מטל",
+      "licence_valid_until": "2027-02-17",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "הונדה ג׳אז כחול מטלי"
+    },
+    {
       "plate": "7873150",
       "reports": 1,
       "registry_colour": null,
@@ -2234,6 +3594,16 @@
       "recorded_vehicle_description": "טויוטה יאריס כחולה משנת 2003"
     },
     {
+      "plate": "80009804",
+      "reports": 1,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2027-08-17",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "ב.מ.וו M4 COMPETITION, שחור"
+    },
+    {
       "plate": "80095201",
       "reports": 1,
       "registry_colour": "כסף",
@@ -2242,6 +3612,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "סובארו פורסטר כסופה"
+    },
+    {
+      "plate": "80340103",
+      "reports": 1,
+      "registry_colour": null,
+      "licence_valid_until": null,
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טנדר RAM כסוף"
     },
     {
       "plate": "8044837",
@@ -2262,6 +3642,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "טויוטה קורולה לבנה"
+    },
+    {
+      "plate": "82166602",
+      "reports": 1,
+      "registry_colour": "אפור כהה מטלי",
+      "licence_valid_until": "2027-02-12",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "טויוטה YARIS CROSS HSD, צבע אפור כהה מטלי"
     },
     {
       "plate": "82660901",
@@ -2294,24 +3684,44 @@
       "recorded_vehicle_description": "OUTLANDER"
     },
     {
-      "plate": "8502866",
+      "plate": "8306168",
       "reports": 1,
-      "registry_colour": "כסף מטלי",
-      "licence_valid_until": "2027-02-14",
+      "registry_colour": "ברונזה",
+      "licence_valid_until": "2027-05-15",
       "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "COROLLA"
+      "recorded_vehicle_description": "מזדה MAZDA 6, ברונזה"
     },
     {
-      "plate": "85264703",
+      "plate": "83743801",
+      "reports": 1,
+      "registry_colour": "אפור מטל",
+      "licence_valid_until": "2025-09-22",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סקודה OCTAVIA, אפור מטל"
+    },
+    {
+      "plate": "84541902",
       "reports": 1,
       "registry_colour": null,
       "licence_valid_until": null,
       "test_date": null,
+      "has_disability_tag": false,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "מאזדה 6 אפור כהה"
+    },
+    {
+      "plate": "8491375",
+      "reports": 1,
+      "registry_colour": "אפור כהה",
+      "licence_valid_until": "2026-11-26",
+      "test_date": null,
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "קיה סלטוס אפור כהה"
+      "recorded_vehicle_description": "פורד FOCUS, אפור כהה"
     },
     {
       "plate": "8544860",
@@ -2344,6 +3754,36 @@
       "recorded_vehicle_description": "סוזוקי ספלאש לבנה"
     },
     {
+      "plate": "87161104",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-10-25",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "אומודה OMODA 7 PHEV, שנהב לבן"
+    },
+    {
+      "plate": "8764054",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-01-02",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פורד פוקוס שנהב לבן"
+    },
+    {
+      "plate": "88020503",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-03-10",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סיטרואן ג׳מפי שנהב לבן"
+    },
+    {
       "plate": "88687001",
       "reports": 1,
       "registry_colour": "שחור",
@@ -2374,6 +3814,26 @@
       "recorded_vehicle_description": "משאית עם גרור"
     },
     {
+      "plate": "9093264",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-10-22",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "פורד FOCUS כסף"
+    },
+    {
+      "plate": "9351264",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-11-12",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "מזדה MAZDA 2, כסף"
+    },
+    {
       "plate": "9511932",
       "reports": 1,
       "registry_colour": null,
@@ -2384,14 +3844,14 @@
       "recorded_vehicle_description": "Chevrolet Captiva"
     },
     {
-      "plate": "9689354",
+      "plate": "9688954",
       "reports": 1,
       "registry_colour": "כחול",
       "licence_valid_until": "2027-04-04",
       "test_date": null,
-      "has_disability_tag": false,
+      "has_disability_tag": null,
       "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "מזדה 6 כחולה"
+      "recorded_vehicle_description": "מזדה 3 כחולה"
     },
     {
       "plate": "9756234",
@@ -2404,5 +3864,5 @@
       "recorded_vehicle_description": "YARIS"
     }
   ],
-  "missing_capture_count": 59
+  "missing_capture_count": 73
 }
