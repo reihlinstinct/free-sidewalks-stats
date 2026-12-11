@@ -2,9 +2,9 @@
   "schema_version": 1,
   "notice": "הנתונים מתארים דיווחים שנאספו, לא את היקף העבירות בעיר. דיווח אינו הוכחה לקנס, לטיפול או לקביעה משפטית. נתוני המאגר הם צילום מצב ואינם מוכיחים תוקף היסטורי. אין תמונות או פרטי מדווח.",
   "totals": {
-    "filed": 361,
+    "filed": 362,
     "sidewalk": 195,
-    "vehicles": 198,
+    "vehicles": 199,
     "repeat_vehicles": 54
   },
   "sections": [
@@ -130,7 +130,7 @@
         ],
         [
           "הפורצים",
-          82
+          83
         ],
         [
           "הפלמח",
@@ -663,6 +663,10 @@
         ],
         [
           "3689237",
+          1
+        ],
+        [
+          "37068702",
           1
         ],
         [
@@ -1249,6 +1253,10 @@
         [
           "2026-12-06",
           2
+        ],
+        [
+          "לא ידוע",
+          1
         ]
       ]
     ],
@@ -1273,7 +1281,7 @@
         ],
         [
           "2026-10-11",
-          13
+          14
         ],
         [
           "2026-10-12",
@@ -1402,7 +1410,7 @@
         ],
         [
           "07:00",
-          11
+          12
         ],
         [
           "08:00",
@@ -1475,7 +1483,7 @@
         ],
         [
           "ראשון",
-          57
+          58
         ],
         [
           "חמישי",
@@ -1508,7 +1516,7 @@
         ],
         [
           "2026-W41",
-          36
+          37
         ],
         [
           "2026-W42",
@@ -1576,6 +1584,10 @@
           3
         ],
         [
+          "red_white_curb_parking",
+          3
+        ],
+        [
           "abandoned_vehicle",
           2
         ],
@@ -1597,10 +1609,6 @@
         ],
         [
           "red_white",
-          2
-        ],
-        [
-          "red_white_curb_parking",
           2
         ],
         [
@@ -1863,7 +1871,7 @@
       0,
       17,
       6,
-      8,
+      9,
       0,
       2,
       9,
@@ -2802,6 +2810,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "Mitsubishi Outlander white"
+    },
+    {
+      "plate": "37068702",
+      "reports": 1,
+      "registry_colour": "שנהב לבן",
+      "licence_valid_until": "2027-09-09",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "מזדה 2 שנהב לבן"
     },
     {
       "plate": "37684604",
