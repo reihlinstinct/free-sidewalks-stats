@@ -2,10 +2,10 @@
   "schema_version": 1,
   "notice": "הנתונים מתארים דיווחים שנאספו, לא את היקף העבירות בעיר. דיווח אינו הוכחה לקנס, לטיפול או לקביעה משפטית. נתוני המאגר הם צילום מצב ואינם מוכיחים תוקף היסטורי. אין תמונות או פרטי מדווח.",
   "totals": {
-    "filed": 365,
-    "sidewalk": 195,
-    "vehicles": 199,
-    "repeat_vehicles": 54
+    "filed": 367,
+    "sidewalk": 197,
+    "vehicles": 200,
+    "repeat_vehicles": 55
   },
   "sections": [
     [
@@ -61,6 +61,10 @@
         ],
         [
           "הורקניה",
+          2
+        ],
+        [
+          "הלל",
           2
         ],
         [
@@ -190,6 +194,10 @@
         ],
         [
           "הורקניה",
+          2
+        ],
+        [
+          "הלל",
           2
         ],
         [
@@ -443,6 +451,10 @@
         ],
         [
           "3976534",
+          2
+        ],
+        [
+          "45452403",
           2
         ],
         [
@@ -1264,7 +1276,7 @@
         ],
         [
           "2026-12-31",
-          3
+          5
         ],
         [
           "לא ידוע",
@@ -1561,7 +1573,7 @@
       [
         [
           "חניה על מדרכה",
-          195
+          197
         ],
         [
           "red_white_curb",
@@ -2256,6 +2268,16 @@
       "has_disability_tag": false,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": ""
+    },
+    {
+      "plate": "45452403",
+      "reports": 2,
+      "registry_colour": "white",
+      "licence_valid_until": "2027-06-04",
+      "test_date": null,
+      "has_disability_tag": true,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "Toyota Proace City white"
     },
     {
       "plate": "46262503",
@@ -3898,5 +3920,5 @@
       "recorded_vehicle_description": "YARIS"
     }
   ],
-  "missing_capture_count": 76
+  "missing_capture_count": 78
 }
