@@ -2,7 +2,7 @@
   "schema_version": 1,
   "notice": "הנתונים מתארים דיווחים שנאספו, לא את היקף העבירות בעיר. דיווח אינו הוכחה לקנס, לטיפול או לקביעה משפטית. נתוני המאגר הם צילום מצב ואינם מוכיחים תוקף היסטורי. אין תמונות או פרטי מדווח.",
   "totals": {
-    "filed": 363,
+    "filed": 364,
     "sidewalk": 195,
     "vehicles": 199,
     "repeat_vehicles": 54
@@ -274,6 +274,10 @@
         ],
         [
           "יוסי בן יועזר",
+          1
+        ],
+        [
+          "יפו",
           1
         ],
         [
@@ -1260,7 +1264,7 @@
         ],
         [
           "2026-12-31",
-          1
+          2
         ],
         [
           "לא ידוע",
@@ -1600,6 +1604,10 @@
           2
         ],
         [
+          "bicycle_rack_request",
+          2
+        ],
+        [
           "construction_fencing_broken",
           2
         ],
@@ -1629,10 +1637,6 @@
         ],
         [
           "abandoned_bicycle",
-          1
-        ],
-        [
-          "bicycle_rack_request",
           1
         ],
         [
@@ -3894,5 +3898,5 @@
       "recorded_vehicle_description": "YARIS"
     }
   ],
-  "missing_capture_count": 74
+  "missing_capture_count": 75
 }
