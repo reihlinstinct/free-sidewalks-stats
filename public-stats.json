@@ -2,10 +2,10 @@
   "schema_version": 1,
   "notice": "הנתונים מתארים דיווחים שנאספו, לא את היקף העבירות בעיר. דיווח אינו הוכחה לקנס, לטיפול או לקביעה משפטית. נתוני המאגר הם צילום מצב ואינם מוכיחים תוקף היסטורי. אין תמונות או פרטי מדווח.",
   "totals": {
-    "filed": 367,
-    "sidewalk": 197,
-    "vehicles": 200,
-    "repeat_vehicles": 55
+    "filed": 374,
+    "sidewalk": 202,
+    "vehicles": 204,
+    "repeat_vehicles": 56
   },
   "sections": [
     [
@@ -13,7 +13,7 @@
       [
         [
           "חרלפ",
-          67
+          70
         ],
         [
           "הפורצים",
@@ -28,12 +28,12 @@
           9
         ],
         [
-          "הפלמ\"ח",
+          "איתמר בן אבי",
           6
         ],
         [
-          "איתמר בן אבי",
-          5
+          "הפלמ\"ח",
+          6
         ],
         [
           "בן סרוק",
@@ -45,6 +45,10 @@
         ],
         [
           "הל\"ה",
+          3
+        ],
+        [
+          "רד\"ק",
           3
         ],
         [
@@ -69,10 +73,6 @@
         ],
         [
           "רבי חייא (הגדול)",
-          2
-        ],
-        [
-          "רד\"ק",
           2
         ],
         [
@@ -130,11 +130,11 @@
       [
         [
           "חרלפ",
-          115
+          118
         ],
         [
           "הפורצים",
-          83
+          84
         ],
         [
           "הפלמח",
@@ -142,7 +142,7 @@
         ],
         [
           "איתמר בן אבי",
-          20
+          21
         ],
         [
           "גנרל פייר קניג",
@@ -178,6 +178,10 @@
         ],
         [
           "בן יהודה",
+          4
+        ],
+        [
+          "רד\"ק",
           4
         ],
         [
@@ -222,10 +226,6 @@
         ],
         [
           "רבן יוחנן בן זכאי",
-          2
-        ],
-        [
-          "רד\"ק",
           2
         ],
         [
@@ -518,6 +518,10 @@
           2
         ],
         [
+          "88687001",
+          2
+        ],
+        [
           "91695201",
           2
         ],
@@ -567,6 +571,10 @@
         ],
         [
           "21242502",
+          1
+        ],
+        [
+          "21449402",
           1
         ],
         [
@@ -914,6 +922,10 @@
           1
         ],
         [
+          "66103103",
+          1
+        ],
+        [
           "66104504",
           1
         ],
@@ -1046,6 +1058,10 @@
           1
         ],
         [
+          "8368681",
+          1
+        ],
+        [
           "83743801",
           1
         ],
@@ -1082,10 +1098,6 @@
           1
         ],
         [
-          "88687001",
-          1
-        ],
-        [
           "8995334",
           1
         ],
@@ -1111,6 +1123,10 @@
         ],
         [
           "9756234",
+          1
+        ],
+        [
+          "9995552",
           1
         ]
       ]
@@ -1279,6 +1295,10 @@
           5
         ],
         [
+          "2027-01-01",
+          7
+        ],
+        [
           "לא ידוע",
           1
         ]
@@ -1418,6 +1438,10 @@
         [
           "2026-11-21",
           2
+        ],
+        [
+          "2027-01-01",
+          7
         ]
       ]
     ],
@@ -1426,7 +1450,7 @@
       [
         [
           "05:00",
-          101
+          108
         ],
         [
           "06:00",
@@ -1510,12 +1534,12 @@
           58
         ],
         [
-          "חמישי",
-          44
+          "שישי",
+          49
         ],
         [
-          "שישי",
-          42
+          "חמישי",
+          44
         ],
         [
           "שני",
@@ -1565,6 +1589,10 @@
         [
           "2026-W47",
           9
+        ],
+        [
+          "2026-W53",
+          7
         ]
       ]
     ],
@@ -1573,7 +1601,7 @@
       [
         [
           "חניה על מדרכה",
-          197
+          202
         ],
         [
           "red_white_curb",
@@ -1664,6 +1692,10 @@
           1
         ],
         [
+          "bollard_request",
+          1
+        ],
+        [
           "broken_sidewalk_asphalt",
           1
         ],
@@ -1713,6 +1745,10 @@
         ],
         [
           "signage_request",
+          1
+        ],
+        [
+          "street_lighting_outage",
           1
         ],
         [
@@ -1845,7 +1881,7 @@
       0,
       0,
       0,
-      17,
+      24,
       0,
       0,
       7,
@@ -2430,6 +2466,16 @@
       "recorded_vehicle_description": "סיאט איביזה אפורה"
     },
     {
+      "plate": "88687001",
+      "reports": 2,
+      "registry_colour": "שחור",
+      "licence_valid_until": "2027-05-24",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": "2024-11-15 (issued)",
+      "recorded_vehicle_description": ""
+    },
+    {
       "plate": "91695201",
       "reports": 2,
       "registry_colour": "אפור ברונזה",
@@ -2558,6 +2604,16 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "סוזוקי CROSSOVER, שנהב לבן"
+    },
+    {
+      "plate": "21449402",
+      "reports": 1,
+      "registry_colour": "כסף מטלי",
+      "licence_valid_until": "2027-10-26",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סוזוקי IGNIS"
     },
     {
       "plate": "22560003",
@@ -3420,6 +3476,16 @@
       "recorded_vehicle_description": "מזדה 3 אפורה"
     },
     {
+      "plate": "66103103",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-03-02",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סובארו FORESTER"
+    },
+    {
       "plate": "66104504",
       "reports": 1,
       "registry_colour": null,
@@ -3750,6 +3816,16 @@
       "recorded_vehicle_description": "מזדה MAZDA 6, ברונזה"
     },
     {
+      "plate": "8368681",
+      "reports": 1,
+      "registry_colour": "כסף מילניום",
+      "licence_valid_until": "2027-10-22",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "לקסוס IS300H"
+    },
+    {
       "plate": "83743801",
       "reports": 1,
       "registry_colour": "אפור מטל",
@@ -3840,16 +3916,6 @@
       "recorded_vehicle_description": "סיטרואן ג׳מפי שנהב לבן"
     },
     {
-      "plate": "88687001",
-      "reports": 1,
-      "registry_colour": "שחור",
-      "licence_valid_until": "2027-05-24",
-      "test_date": null,
-      "has_disability_tag": true,
-      "disability_tag_valid_until": null,
-      "recorded_vehicle_description": "יונדאי אקסנט שחורה"
-    },
-    {
       "plate": "8995334",
       "reports": 1,
       "registry_colour": "אפור בהיר",
@@ -3918,6 +3984,16 @@
       "has_disability_tag": null,
       "disability_tag_valid_until": null,
       "recorded_vehicle_description": "YARIS"
+    },
+    {
+      "plate": "9995552",
+      "reports": 1,
+      "registry_colour": "כסף",
+      "licence_valid_until": "2027-03-25",
+      "test_date": null,
+      "has_disability_tag": null,
+      "disability_tag_valid_until": null,
+      "recorded_vehicle_description": "סקודה CITIGO"
     }
   ],
   "missing_capture_count": 78
